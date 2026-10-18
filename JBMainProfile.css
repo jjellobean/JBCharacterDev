@@ -39,17 +39,17 @@
 
 .jb_freeform_outside h4 {
   padding: 0px;
-  margin: 0px;
-  margin-top: 12px;
-  text-align: center;
-  font-family: var(--decortext);
-  font-size: 36px;
+  margin: 0px !important;
+  margin-top: 12px !important;
+  text-align: center !important;
+  font-family: var(--decortext) !important;
+  font-size: 36px !important;
   line-height: 1;
   text-shadow: var(--textshadow);
 }
 
 .jb_freeform_outside h4:first-of-type {
-  margin-top: 0px;
+  margin-top: 0px !important;
 }
 
 .jb_freeform_outside i {
